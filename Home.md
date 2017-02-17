@@ -11,4 +11,7 @@ Welcome to the tinyhsp wiki!
 
 TinyHSP については<a href="https://github.com/kikeroga3/tinyhsp">こちら</a>をご覧ください。無料で入手・利用できるプログラム言語です。
 
-※なお、まだ構想中のイベントです。
+##※なお、まだ構想中のイベントです。
+
+コンテストについてご意見、お問い合わせなどありましたら、どうぞ<a href="https://github.com/kikeroga3/tinyhsp/issues/2">コチラ</a>まで。
+見切り発車でやってますので、お気軽に書き込んでいただいて結構です。
