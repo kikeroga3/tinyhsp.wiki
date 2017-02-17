@@ -9,7 +9,7 @@ Welcome to the tinyhsp wiki!
 小規模ながら投稿プログラムを掲載するスタイルで行い、オンライン投票で最優秀賞を決定。
 最優秀賞のほか、kikeroga3氏独断の審査員賞も選出し、ささやかながらいずれの賞にも賞品を用意したいと思ってます。
 
-TinyHSP については<a href="https://github.com/kikeroga3/tinyhsp">こちら</a>をご覧ください。無料で入手・利用できるプログラム言語です。
+TinyHSP については<a href="https://github.com/kikeroga3/tinyhsp">こちら</a>をご覧ください。無料で入手・利用できるトイプログラム言語です。
 
 ###参加方法
 開催期間中に自作プログラムをメールに添付して以下アドレスまでお送りください。
