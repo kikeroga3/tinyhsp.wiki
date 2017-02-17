@@ -4,7 +4,7 @@ Welcome to the tinyhsp wiki!
 
 ![tinyhspx_ok](https://github.com/kikeroga3/tinyhsp/blob/master/extra/tamarin.jpg)
 
-##期間：2017年4月1日から7月31日まで。
+##期間：2017年3月25日から7月31日まで。
 
 小規模ながら投稿プログラムを掲載するスタイルで行い、オンライン投票で最優秀賞を決定。
 最優秀賞のほか、kikeroga3氏独断の審査員賞も選出し、ささやかながらいずれの賞にも賞品を用意したいと思ってます。
