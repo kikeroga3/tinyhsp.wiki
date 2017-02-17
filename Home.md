@@ -17,10 +17,8 @@ TinyHSP については<a href="https://github.com/kikeroga3/tinyhsp">こちら<
 ![kikeroga3mail](https://cloud.githubusercontent.com/assets/24917310/23075324/50797ce8-f57f-11e6-96f7-8b09d96707f6.png)
 
 プログラムファイルは文字コードUTF-8のテキスト形式でお願いします。
-
-今回のコンテストの対象はTinyHSPタイニー版です。Extra版ではありませんのでご注意ください。
-
 お送りいただいた作品は本サイトで公開し、オンライン投票の対象となります。
+また、今回のコンテストの対象はTinyHSPタイニー版です。画像と文字の表示できるExtra版ではありませんのでご注意ください。
 
 コンテストについてご意見、お問い合わせなどありましたら、どうぞ<a href="https://github.com/kikeroga3/tinyhsp/issues/2">コチラ</a>まで。
 見切り発車でやっておりますので、お気軽に書き込んでいただいて結構です。
