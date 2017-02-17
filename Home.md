@@ -19,7 +19,7 @@ TinyHSP については<a href="https://github.com/kikeroga3/tinyhsp">こちら<
 
 今回のコンテストの対象はTinyHSPタイニー版です。Extra版ではありませんのでご注意ください。
 
-##※なお、まだ構想中のイベントです。
-
 コンテストについてご意見、お問い合わせなどありましたら、どうぞ<a href="https://github.com/kikeroga3/tinyhsp/issues/2">コチラ</a>まで。
 見切り発車でやってますので、お気軽に書き込んでいただいて結構です。
+
+##※なお、まだ構想中のイベントです。
