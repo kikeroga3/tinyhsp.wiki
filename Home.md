@@ -27,5 +27,3 @@ TinyHSP については<a href="https://github.com/kikeroga3/tinyhsp">こちら<
 どんなスタイルでもOKですのでご支援いただける方、上記メールアドレスまでご一報くださいませ。
 
 ##※なお、まだ構想中のイベントです。
-
-<script>(function(t,e,o,n){var s,c,i;t.SMCX=t.SMCX||[],e.getElementById(n)||(s=e.getElementsByTagName(o),c=s[s.length-1],i=e.createElement(o),i.type="text/javascript",i.async=!0,i.id=n,i.src=["https:"===location.protocol?"https://":"http://","widget.surveymonkey.com/collect/website/js/TUIEEKHTHOQEEzmSJz7Iw_2FgiVDXC_2FCbC2oz91GoFw215hf_2FLtQR7VC1dWb9y6HXx.js"].join(""),c.parentNode.insertBefore(i,c))})(window,document,"script","smcx-sdk");</script><a style="font: 12px Helvetica, sans-serif; color: #999; text-decoration: none;" href=https://jp.surveymonkey.com/mp/customer-satisfaction-surveys/> オンライン投票のテスト </a>
