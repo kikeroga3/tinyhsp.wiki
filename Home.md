@@ -2,7 +2,7 @@ Welcome to the tinyhsp wiki!
 
 #第１回 TinyHSP プログラムコンテスト開催！
 
-![tinyhspx_ok](https://cloud.githubusercontent.com/assets/24917310/23071003/45e199a0-f570-11e6-8e74-21320d8e72de.jpg)
+![tinyhspx_ok](https://github.com/kikeroga3/tinyhsp/blob/master/extra/tamarin.jpg)
 
 ##期間：2017年4月1日から7月31日まで。
 
