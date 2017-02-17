@@ -11,13 +11,16 @@ Welcome to the tinyhsp wiki!
 
 TinyHSP については<a href="https://github.com/kikeroga3/tinyhsp">こちら</a>をご覧ください。無料で入手・利用できるプログラム言語です。
 
-開催期間中に自作プログラムをメールに添付して以下アドレスまでお送りください。
+###参加方法
+開催期間中に自作プログラムをメールに添付して以下アドレスまでお送りいただきます。
 
 ![kikeroga3mail](https://cloud.githubusercontent.com/assets/24917310/23075324/50797ce8-f57f-11e6-96f7-8b09d96707f6.png)
 
 プログラムファイルは文字コードUTF-8のテキスト形式でお願いします。
 
 今回のコンテストの対象はTinyHSPタイニー版です。Extra版ではありませんのでご注意ください。
+
+お送りいただいた作品は本サイトで公開し、オンライン投票の対象となります。
 
 コンテストについてご意見、お問い合わせなどありましたら、どうぞ<a href="https://github.com/kikeroga3/tinyhsp/issues/2">コチラ</a>まで。
 見切り発車でやってますので、お気軽に書き込んでいただいて結構です。
