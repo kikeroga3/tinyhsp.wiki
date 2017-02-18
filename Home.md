@@ -26,4 +26,6 @@ TinyHSP については<a href="https://github.com/kikeroga3/tinyhsp">こちら<
 ###協賛募集
 どんなスタイルでもOKですのでご支援いただける方、上記メールアドレスまでご一報くださいませ。
 
+<a href="https://jp.surveymonkey.com/r/GMZ3QWH">オンライン投票のテスト</a>
+
 ##※なお、まだ構想中のイベントです。
