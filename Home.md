@@ -23,7 +23,7 @@ TinyHSP については<a href="https://github.com/kikeroga3/tinyhsp">こちら<
 ###応募作品の公開
 作品は本サイトで公開され、オンライン投票の対象となります。ご承知おきください。
 
-<a href="https://github.com/kikeroga3/tinyhsp/wiki/TinyHSP_Contest_2017">投稿作品ページサンプル</a>
+<a href="https://github.com/kikeroga3/tinyhsp/wiki/contest2017">投稿作品ページサンプル</a>
 
 <a href="https://jp.surveymonkey.com/r/GMZ3QWH">オンライン投票のテスト</a>
 
