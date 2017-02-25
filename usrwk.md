@@ -1,3 +1,6 @@
+TinyHSPのプログラム作品を掲載するページです。
+自作品へのリンクを貼るなど、自由に編集してもらってかまいません。
+
 <p>[tinyhsp]柿ゲット！<br>
 <a href="https://github.com/kikeroga3/tinyhsp/blob/work/2017/kakiget.hs"><img src="https://cloud.githubusercontent.com/assets/24917310/23020538/e2142540-f48a-11e6-9019-a880e5599b8c.png" width="33%" height="33%" alt="kakiget"></a>
 
