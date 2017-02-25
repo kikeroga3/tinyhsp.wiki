@@ -13,7 +13,7 @@ TinyHSPでつくった自作プログラム(※)をメールに添付して以�
 
 ※プログラムファイルは文字コード「UTF-8」のテキスト形式で保存してね。
 
-<a href="https://github.com/kikeroga3/tinyhsp/wiki/usrwk">投稿作品ページ</a>
+<a href="https://github.com/kikeroga3/tinyhsp/wiki/usrwk">TinyHSP投稿作品ページ</a>
 
 ご意見、お問い合わせなどありましたら、どうぞ<a href="https://github.com/kikeroga3/tinyhsp/issues/2">コチラ</a>まで。
 お気軽に書き込んでください。
