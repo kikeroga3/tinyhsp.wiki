@@ -7,7 +7,7 @@ Welcome to the tinyhsp wiki!
 TinyHSP については<a href="https://github.com/kikeroga3/tinyhsp">こちら</a>をご覧ください。無料で入手・利用できるトイプログラム言語です。
 
 ###投稿プログラム募集
-TinyHSPでつくった自作プログラム(※)をメールに添付して以下アドレスまでお送りください。
+TinyHSPでつくった自作プログラム(※)をメールに添付して以下アドレスまでお送りいただければ紹介・掲載させていただきます。
 
 ![kikeroga3mail](https://cloud.githubusercontent.com/assets/24917310/23075324/50797ce8-f57f-11e6-96f7-8b09d96707f6.png)
 
