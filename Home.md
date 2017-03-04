@@ -1,6 +1,6 @@
 Welcome to the tinyhsp wiki!
 
-#噂の随刊 CuteHSP マガジン
+#噂の随刊 CuteHSP マガジン<img src="https://raw.githubusercontent.com/kikeroga3/tinyhsp/master/source/cutehsp.ico">
 
 ![tinyhspx_ok](https://github.com/kikeroga3/tinyhsp/blob/master/extra/tamarin.jpg)
 
