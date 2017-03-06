@@ -4,7 +4,7 @@ Welcome to the cutehsp wiki!
 
 ![tinyhspx_ok](https://github.com/kikeroga3/tinyhsp/blob/master/extra/tamarin.jpg)
 
-CuteHSP については<a href="https://github.com/kikeroga3/tinyhsp">こちら</a>をご覧ください。無料で入手・利用できるトイプログラム言語です。
+CuteHSP の詳細については<a href="https://github.com/kikeroga3/tinyhsp">こちら</a>をご覧ください。無料で入手・利用できるキュート(小さくてかわいい)なトイ言語です。
 
 ###投稿プログラム募集
 CuteHSPでつくった自作プログラム(※)を募集しています。
