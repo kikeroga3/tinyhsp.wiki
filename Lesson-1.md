@@ -12,7 +12,7 @@ gosub(ゴゥサブ)				サブルーチンにゴーする
 return(リターン)			俺は必ず戻ってくる
 repeat(リピート)
 loop(ループ)
-continue(コンティニュー)	まだまだー！
+continue(コンティニュー)		まだまだー！
 break(ブレーク)
 if(イフ)
 else(エルス)
