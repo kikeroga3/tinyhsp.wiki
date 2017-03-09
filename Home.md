@@ -14,5 +14,5 @@ CuteHSPでつくった自作プログラム(※)を募集しています。
 
 ※プログラムファイルは文字コード「UTF-8」のテキスト形式で保存してね。
 
-ご意見、お問い合わせなどありましたら、どうぞ<a href="https://github.com/kikeroga3/tinyhsp/issues/2">コチラ</a>まで。
+ご意見、お問い合わせなどありましたら、どうぞ<a href="https://github.com/kikeroga3/tinyhsp/issues/3">コチラ</a>まで。
 お気軽に書き込んでください。
