@@ -10,7 +10,7 @@ CuteHSP の詳細については<a href="https://github.com/kikeroga3/tinyhsp">�
 CuteHSPでつくった自作プログラム(※)を募集しています。
 プログラムファイルをメールに添付して以下アドレスまでお送りいただければ、<a href="https://github.com/kikeroga3/tinyhsp/wiki/UserWorks">CuteHSP投稿作品ページ</a>で紹介・掲載させていただきます。
 
-![kikeroga3mail](https://cloud.githubusercontent.com/assets/24917310/23075324/50797ce8-f57f-11e6-96f7-8b09d96707f6.png)
+![cutehsp_mail](https://cloud.githubusercontent.com/assets/24917310/25261793/eb1e8be0-268e-11e7-81e7-90a7f24a43e1.png)
 
 ※プログラムファイルは文字コード「UTF-8」のテキスト形式で保存してね。
 
