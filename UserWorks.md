@@ -9,7 +9,9 @@ CuteHSPのプログラム作品を掲載するページです。
 左右のカーソルキーとスペースキーで噴射を行い、クレーターの底に着陸するゲーム。落下速度が大きいとクラッシュしてしまうので左右と下方への噴射をうまく制御して軟着陸する。燃料がなくなると噴射できなくなるので注意！燃料の残量がスコアになる。<br>
 <a href="https://github.com/kikeroga3/tinyhsp/blob/work/2017/landing.hs"><img src="https://cloud.githubusercontent.com/assets/24917310/23020539/e214b8b6-f48a-11e6-8bf0-03d504987fa6.png" width="33%" height="33%" alt="landing"></a>
 
-<p>[cutehspx]TINY TREK<br>
+<p><b>[cutehspx]TINY TREK</b><br>
+かの有名な宇宙大作戦ゲーム。操作はカーソルキーでコマンドを選び、[Enter]で決定。君は名艦長になれるか！？
+<a href="https://github.com/kikeroga3/startrek_game/blob/master/STARTREK_JP.TXT">参考マニュアル</a><br>
 <a href="https://github.com/kikeroga3/tinyhsp/blob/work/2017/tinytrek.hs"><img src="https://cloud.githubusercontent.com/assets/24917310/23306131/5f1a4960-fae5-11e6-88a0-2d58cea2b206.png" width="33%" height="33%" alt="tinytrek"></a>
 
 <p>[cutehspx]バイナリロード<br>
