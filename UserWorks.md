@@ -14,11 +14,14 @@ CuteHSPのプログラム作品を掲載するページです。
 <a href="https://github.com/kikeroga3/startrek_game/blob/master/STARTREK_JP.TXT">参考マニュアル</a><br>
 <a href="https://github.com/kikeroga3/tinyhsp/blob/work/2017/tinytrek.hs"><img src="https://cloud.githubusercontent.com/assets/24917310/23306131/5f1a4960-fae5-11e6-88a0-2d58cea2b206.png" width="33%" height="33%" alt="tinytrek"></a>
 
-<p>[cutehspx]バイナリロード<br>
+<p><b>[cutehspx]バイナリロード</b><br>
+穴を飛び越えながらどこまでも走ってゆくワンキーゲーム。マウスクリックまたはスペースキーで走る男がジャンプします。押し続けると高くジャンプするので穴に落ちないよう調節しながら走り続けてください。どこまでも永久に…それがバイナリロードへの道なのです。<br>
 <a href="https://github.com/kikeroga3/tinyhsp/blob/work/2017/broad.zip"><img src="https://cloud.githubusercontent.com/assets/24917310/25184455/733aeb62-2555-11e7-814d-fc88987b1b28.png" width="33%" height="33%" alt="broad"></a>
 
-<p>[cutehsp]PCMEN<br>
+<p><b>[cutehsp]PCMEN</b><br>
+カラフルオバケにつかまらないよう、路にちらばったフードをすべて食べまくれ！それがピーシーメンの使命なのだ…<br>
 <a href="https://github.com/kikeroga3/tinyhsp/blob/work/2017/pcmen.hs"><img src="https://cloud.githubusercontent.com/assets/24917310/25184456/733c4f8e-2555-11e7-8b61-492f4de5e239.png" width="33%" height="33%" alt="pcmen"></a>
 
-<p>[cutehsp]UFO ATTACK!<br>
+<p><b>[cutehsp]UFO ATTACK!</b><br>
+せまりくるUFOを撃墜せよ！UFOが体当たりした地面には穴があき、移動できなくなります。左右のカーソルキーで砲台を移動、スペースキーでビームを発射します。君は何機のUFOを落とせるか？<br>
 <a href="https://github.com/kikeroga3/tinyhsp/blob/work/2017/ufo_atk.hs"><img src="https://cloud.githubusercontent.com/assets/24917310/25184486/8e65b7be-2555-11e7-97be-2071c8b9fc0b.png" width="33%" height="33%" alt="ufo_atk"></a>
