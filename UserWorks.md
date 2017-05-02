@@ -30,4 +30,4 @@ CuteHSPのプログラム作品を掲載するページです。
 一辺を７の倍数のドット数とするキャラクターパターン作成ツールです。１キャラクター毎に使える色数が３色と少なめですが、わずか64KBのデータファイル中に、28×28ドットなら275個、21×21ドットなら477個、14×14ドットなら1000個、7×7ドットなら2909個のキャラクターデータを格納することができます。
 作成したデータをサブルーチン呼び出しで簡単に表示できるサンプルプログラム(exdot.hs)も同梱してますので、内容を参考に自作プログラムなどにぜひご活用ください。
 なお、ツールはエクストラ用ですが、キャラクター表示はミニマムでも実行可能です。<br>
-<a href="https://github.com/kikeroga3/tinyhsp/blob/work/2017/ex_doted.hs"><img src="https://cloud.githubusercontent.com/assets/24917310/25604952/863ccd24-2f42-11e7-8ff9-070e63ee6fe9.png" width="33%" height="33%" alt="ex_doted"></a>
+<a href="https://github.com/kikeroga3/tinyhsp/blob/work/2017/ex_doted.zip"><img src="https://cloud.githubusercontent.com/assets/24917310/25604952/863ccd24-2f42-11e7-8ff9-070e63ee6fe9.png" width="33%" height="33%" alt="ex_doted"></a>
