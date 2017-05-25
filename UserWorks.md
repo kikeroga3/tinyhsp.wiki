@@ -2,7 +2,7 @@ CuteHSPのプログラム作品を掲載するページです。
 自作品へのリンクを貼るなど、自由に編集してもらってかまいません。
 
 <p><b>[cutehsp]ラインドロー</b><br>
-ラインのみで絵を描く線画ツール。マウスの右クリックでラインの開始点から指定する状態になり、左クリックで連続してラインを引き、描いていきます。[ESC]でいつでもデータをセーブできます。<br>
+ラインのみで絵を描く線画ツール。マウスの右クリックでラインの開始点から指定する状態になり、左クリックで連続してラインを引きます。[ESC]でいつでもデータをセーブできます。<br>
 <a href="https://github.com/kikeroga3/tinyhsp/blob/work/2017/line_draw.zip"><img src="https://cloud.githubusercontent.com/assets/24917310/26459664/2c299146-41b2-11e7-8259-95b8ad9805e4.png" width="33%" height="33%" alt="line_draw"></a>
 
 <p><b>[cutehspx]キャラクターパターン作成ツール</b><br>
