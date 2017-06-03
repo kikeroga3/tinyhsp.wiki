@@ -1,6 +1,10 @@
 CuteHSPのプログラム作品を掲載するページです。
 自作品へのリンクを貼るなど、自由に編集してもらってかまいません。
 
+<p><b>[cutehspx]ラインペイント</b><br>
+ライン(線をひく)とペイント(色を塗る)の２つのモードを切り替えながら描くグラフィックツールです。画像を圧縮して保存するのではなく、ラインの始点・終点、ペイントの開始点の座標を保存するので無駄がなく、きわめて小さなデータサイズになるのが特徴です。また、このツールで描いたグラフィックデータを募集しています(アーカイブファイルに含めたいと考えています)。ご連絡は「cutehsp＠outlook.jp」まで。<br>
+<a href="https://github.com/kikeroga3/tinyhsp/blob/work/2017/LinePaint.zip"><img src="https://cloud.githubusercontent.com/assets/24917310/26751163/c18f7586-486d-11e7-9921-c98a90a6e4c3.png" width="33%" height="33%" alt="line_paint"></a>
+
 <p><b>[cutehsp]ラインドロー</b><br>
 ラインのみで絵を描くシンプルな線画ツール。マウスの右クリックでラインの開始点から指定する状態になり、左クリックで連続してラインを引きます。[ESC]でいつでもデータをセーブできます。画像を圧縮して保存するのではなく、ラインの始点・終点の座標を保存しているのでデータサイズがきわめて小さくなるのが特徴かもしれません。同じ画像を白黒2値のpngで保存した場合の1/10以下になります。<br>
 <a href="https://github.com/kikeroga3/tinyhsp/blob/work/2017/line_draw.zip"><img src="https://cloud.githubusercontent.com/assets/24917310/26459664/2c299146-41b2-11e7-8259-95b8ad9805e4.png" width="33%" height="33%" alt="line_draw"></a>
